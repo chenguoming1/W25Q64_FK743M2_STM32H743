@@ -1,0 +1,41 @@
+# Build output
+build/
+*.elf
+*.stldr
+*.map
+*.o
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# STM32CubeIDE
+.settings/
+.project
+.cproject
+Debug/
+Release/
+
+# Keil
+*.uvguix.*
+*.uvoptx.*
+*.uvprojx/
+*.uvoptb/
+*.uvproj/
+*.dep
+
+# IAR
+*.ewp
+*.eww
+*.ewd
+
+# Other
+*.bak
